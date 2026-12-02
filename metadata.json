@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "CineFrame Studio",
+  "description": "Screenplay-to-storyboard and pre-visualization platform with moodboard conditioning, granular Production Design Bible (Characters, Locations, Costumes, Props), dual photorealistic/sketch rendering, animatic preview, and pitch deck exports.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
